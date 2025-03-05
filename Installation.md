@@ -1,4 +1,4 @@
-# 📥 Installation
+# 📥 Install Instructions
 
 > [!CAUTION]
 > **Backup ur current configs before proceeding further. I WILL NOT BE HELD RESPONSIBLE IF U LOSE UR OLD CONFIGS.**
