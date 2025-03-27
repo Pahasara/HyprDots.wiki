@@ -6,8 +6,8 @@
 | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Compositor**              | [Hyprland](https://hyprland.org)                                                                                                                                                |
 | **Status Bar**              | [Waybar](https://github.com/Alexays/Waybar)                                                                                                                                     |
-| **Terminal**                | [Kitty](https://github.com/kovidgoyal/kitty)                                                                                                                                    |
-| **Systemd Startup**         | [UWSM](https://github.com/Vladimir-csp/uwsm)                                                                                                                                     |
+| **Terminal**                | [kitty](https://github.com/kovidgoyal/kitty)                                                                                                                                    |
+| **Systemd Startup**         | [uwsm](https://github.com/Vladimir-csp/uwsm)                                                                                                                                     |
 | **Launcher & Menus** | [rofi (wayland-fork)](https://archlinux.org/packages/extra/x86_64/rofi-wayland/)                                                                                                 |
 | **Notifications**           | [dunst](https://github.com/dunst-project/dunst)                                                                                                                                 |
 | **Screen Locker**           | [hyprlock](https://github.com/hyprwm/hyprlock)                                                                                                                                  |
@@ -26,8 +26,7 @@
 | **File Manager**             | [yazi](https://github.com/sxyazi/yazi), [dolphin](https://github.com/KDE/dolphin) (GUI)                                                                                         |
 | **Wallpaper Daemon**         | [swww](https://github.com/LGFae/swww)                                                                                                                                           |
 | **Media Player**             | [mpv](https://github.com/mpv-player/mpv)                                                                                                                                        |
-| **PDF Reader**               | [zathura](https://github.com/pwmt/zathura), [okular](https://github.com/KDE/okular) (GUI)                                                                                                                                     |
-| **Music Player**       | [musikcube](https://github.com/clangen/musikcube)                                                                                                                               |
+| **PDF Reader**               | [zathura](https://github.com/pwmt/zathura)                                                                                                                                     |
 <br>
 
 ### 🌟 _Useful Tools_
@@ -43,19 +42,19 @@
 
 ### ⚙️ _Other Components_
 
-- _`WhiteSur-Dark`_ - QT/GTK Theme
+- _`Fluent-roundDark`_ - QT Theme
+- _`Colloid-Dark`_ - GTK Theme
 - _`BugSur`_ - QT Icon Theme
-- _`Vortex-Dark-Icons`_ - GTK/Icon Theme
+- _`Breeze-Dark`_ - GTK Icon Theme
 - _`eza`_ - Alternative to _`ls`_ command
 - _`xdg-desktop-portal-hyprland`_ - For Better Functionality and Compatibility
 - _`polkit-kde-agent`_ - Authentication Agent
 - _`brightnessctl`_ - Monitor and Keyboard Brightness Control
 - _`pipewire`_ - Audio Playback (pipewire, pipewire-pulse, pipewire-alsa)
 - _`wireplumber`_ - Session Manager for Pipewire
-- _`nmcli`_ - Connection Manager
+- _`networkmanager`_ - Connection Manager (nmcli)
 - _`vesktop`_ - Discord Client
 - _`libreOffice-fresh`_ - Alternative to MSOffice package
-- _`grimblast-git`_ _`wl-clipboard`_ - Screenshot Utility
 - _`rofi-emoji-git`_ - Emoji selector
 - _`udiskie`_ - USB Device Manager
 - _[`ianny`](https://github.com/zefr0x/ianny)_ - Save me from myself
