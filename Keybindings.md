@@ -115,12 +115,12 @@ This page shows all keybindings available in the HyprDots configuration. These s
 
 | Keybinding | Action |
 |------------|--------|
-| `$mod + N` | Show last notification |
-| `$mod SHIFT + N` | Close all notifications |
+| `Windows + N` | Show last notification |
+| `Windows SHIFT + N` | Close all notifications |
 
 ## 🔧 Utilities
 
 | Keybinding | Action |
 |------------|--------|
-| `$mod + P` | Run color picker |
+| `Windows + P` | Run color picker |
 
