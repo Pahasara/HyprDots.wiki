@@ -1,5 +1,3 @@
-# 📥 Installation
-
 This guide will walk you through the process of installing HyprDots, a complete and customized Hyprland environment for Arch Linux.
 
 ## 📋 Prerequisites
