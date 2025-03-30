@@ -30,7 +30,7 @@ Before beginning the installation, ensure your system meets these requirements:
 
 ```bash
 cd ~
-git clone https://github.com/Pahasara/HyprDots.git
+git clone --depth 1 https://github.com/Pahasara/HyprDots.git
 cd HyprDots
 ```
 
