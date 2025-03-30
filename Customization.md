@@ -146,7 +146,7 @@ $SCRIPT_DIR/random-wall
 ```
 
 Use keybindings (defined in keybinds.conf) to quickly switch between wallpaper categories:
-- `$mod CTRL + [1-5,9,0]` - Select random wallpaper from different categories
+- `$mod + B` - Set random wallpaper
 
 ## Further Customization
 
