@@ -5,16 +5,16 @@ HyprDots is a collection of dotfiles specifically designed for [Hyprland](https:
 ## 📚 Wiki Structure
 
 ### 🛠️ Getting Started
-- [**[Installation](https://github.com/Pahasara/HyprDots/wiki/Installation)**](https://github.com/Pahasara/HyprDots/wiki/Installation) - How to install and set up HyprDots on your system.
-- [**[Components](https://github.com/Pahasara/HyprDots/wiki/Components)**](https://github.com/Pahasara/HyprDots/wiki/Components) - Learn about the core software and tools included in HyprDots.
+- [Installation](https://github.com/Pahasara/HyprDots/wiki/Installation) - How to install and set up HyprDots on your system.
+- [Components](https://github.com/Pahasara/HyprDots/wiki/Components) - Learn about the core software and tools included in HyprDots.
 
 ### ⚙️ Configuration
-- [**[Keybindings](https://github.com/Pahasara/HyprDots/wiki/Keybindings)**](https://github.com/Pahasara/HyprDots/wiki/Keybindings) - A list of essential keyboard shortcuts for efficient navigation.
-- [**[Customization](https://github.com/Pahasara/HyprDots/wiki/Customization)**](https://github.com/Pahasara/HyprDots/wiki/Customization) - Customize your HyprDots setup to fit your preferences.
+- [Keybindings](https://github.com/Pahasara/HyprDots/wiki/Keybindings) - A list of essential keyboard shortcuts for efficient navigation.
+- [Customization](https://github.com/Pahasara/HyprDots/wiki/Customization) - Customize your HyprDots setup to fit your preferences.
 
 ### ❓ Help
-- [**[FAQ](https://github.com/Pahasara/HyprDots/wiki/FAQ)**](https://github.com/Pahasara/HyprDots/wiki/FAQ) - Answers to frequently asked questions.
-- [**[Troubleshooting](https://github.com/Pahasara/HyprDots/wiki/Troubleshooting)**](https://github.com/Pahasara/HyprDots/wiki/Troubleshooting) - Common issues and solutions.
+- [FAQ](https://github.com/Pahasara/HyprDots/wiki/FAQ) - Answers to frequently asked questions.
+- [Troubleshooting](https://github.com/Pahasara/HyprDots/wiki/Troubleshooting) - Common issues and solutions.
 
 
 
