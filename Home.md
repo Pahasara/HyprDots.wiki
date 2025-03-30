@@ -1,12 +1,6 @@
-# 🪄 HyprDots Wiki
-
-Welcome to the **HyprDots** wiki – your comprehensive guide to a modern, customized Hyprland desktop experience.
-
 ## 🌟 Introduction
 
-HyprDots is a collection of dotfiles specifically designed for [[Hyprland](https://hyprland.org/)](https://hyprland.org/), a dynamic tiling Wayland compositor. It focuses on performance, modularity, and a highly customizable setup that integrates well with Arch Linux and its derivatives.
-
----
+HyprDots is a collection of dotfiles specifically designed for [Hyprland](https://hyprland.org/), a dynamic tiling Wayland compositor. It focuses on performance, modularity, and a highly customizable setup that integrates well with Arch Linux and its derivatives.
 
 ## 📚 Wiki Structure
 
@@ -22,7 +16,6 @@ HyprDots is a collection of dotfiles specifically designed for [[Hyprland](https
 - [**[FAQ](https://github.com/Pahasara/HyprDots/wiki/FAQ)**](https://github.com/Pahasara/HyprDots/wiki/FAQ) - Answers to frequently asked questions.
 - [**[Troubleshooting](https://github.com/Pahasara/HyprDots/wiki/Troubleshooting)**](https://github.com/Pahasara/HyprDots/wiki/Troubleshooting) - Common issues and solutions.
 
----
 
 
 
