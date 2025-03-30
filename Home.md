@@ -18,15 +18,15 @@ HyprDots is a meticulously crafted dotfiles collection for [Hyprland](https://hy
 
 ## 📚 Wiki Sections
 
-### Getting Started
+### - Getting Started
 - [**Installation**](https://github.com/Pahasara/HyprDots/wiki/Installation) - Step-by-step guide to setting up HyprDots
 - [**Components**](https://github.com/Pahasara/HyprDots/wiki/Components) - Overview of included software and tools
 
-### Configuration
+### - Configuration
 - [**Keybindings**](https://github.com/Pahasara/HyprDots/wiki/Keybindings) - Complete keyboard shortcuts reference
 - [**Customization**](https://github.com/Pahasara/HyprDots/wiki/Customization) - Personalize HyprDots to match your preferences
 
-### Help
+### - Help
 - [**FAQ**](https://github.com/Pahasara/HyprDots/wiki/FAQ) - Answers to common questions
 - [**Troubleshooting**](https://github.com/Pahasara/HyprDots/wiki/Troubleshooting) - Solutions to common issues
 
