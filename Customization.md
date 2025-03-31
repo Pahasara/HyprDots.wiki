@@ -68,7 +68,7 @@ $HOME/.local/bin/waymod <preset> <theme>
 
 #### Example Usage:
 ```sh
-./waymod bottom azure
+waymod bottom azure
 ```
 
 This applies the `bottom` preset with the `azure` theme.
@@ -142,11 +142,11 @@ Refer to the official [Yazi documentation](https://yazi-rs.github.io/) for addit
 HyprDots includes scripts for wallpaper management, allowing easy changing and randomization of wallpapers from different categories. The main script is located at:
 
 ```sh
-$SCRIPT_DIR/random-wall
+$HOME/.local/bin/random-wall
 ```
 
 Use keybindings (defined in keybinds.conf) to quickly switch between wallpaper categories:
-- `$mod + B` - Set random wallpaper
+- `Super(Windows) + B` - Set random wallpaper
 
 ## Further Customization
 
