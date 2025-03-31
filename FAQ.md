@@ -3,6 +3,7 @@
 ```sh
 pkill waybar && waybar &
 ```
+Or press `Windows SHIFT + B`.
 
 ### 2. Hyprland is not launching
 **Solution:** Check if Hyprland is installed:
