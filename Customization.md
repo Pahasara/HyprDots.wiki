@@ -56,9 +56,11 @@ Waybar provides a customizable status bar with multiple presets and themes inclu
 - **top** - Bar positioned at the top of the screen
 
 ### Available Themes:
+- **autumn** - Orange-focused color scheme
 - **azure** - Blue-focused color scheme
 - **breeze** - Light, airy color palette
 - **fluent** - Modern, translucent design
+- **hacker** - Green-focused color scheme
 
 To switch themes and presets without manually editing configuration files, use the `waymod` script:
 
@@ -117,12 +119,13 @@ The configuration is modular and located in `$HOME/.config/nvim/`.
 
 HyprDots uses **Rofi** for multiple functions:
 
-- Application launcher
-- Emoji selector
-- Calculator
-- WiFi menu
-- Power menu
-- Window switcher
+- Application launcher (Super + Space)
+- Emoji selector       (Super + I)
+- Calculator           (Super + V)
+- Clipboard            (Super + C)
+- WiFi menu            (Super + W)
+- Power menu           (Super + X)
+- Window switcher      (Super Shift + W)
 
 Three themes are available, each with distinct visual styles. Further customization can be done via the [Rofi documentation](https://github.com/davatorium/rofi/wiki).
 
