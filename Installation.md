@@ -29,7 +29,7 @@ Before beginning the installation, ensure your system meets these requirements:
 ### 1️⃣ Clone the Repository
 
 ```bash
-cd ~
+cd
 git clone --depth 1 https://github.com/Pahasara/HyprDots.git
 cd HyprDots
 ```
