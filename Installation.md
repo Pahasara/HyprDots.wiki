@@ -107,7 +107,7 @@ If you need to remove HyprDots:
 ## 📚 Next Steps
 
 After installation, check out these pages to learn more:
-- [Keybindings](https://github.com/Pahasara/HyprDots/wiki/Keybinds) - Learn all available keyboard shortcuts
+- [Keybindings](https://github.com/Pahasara/HyprDots/wiki/Keybindings) - Learn all available keyboard shortcuts
 - [Customization](https://github.com/Pahasara/HyprDots/wiki/Customization) - Personalize your setup
 - [Components](https://github.com/Pahasara/HyprDots/wiki/Components) - Learn about included software
 
