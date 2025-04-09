@@ -7,8 +7,6 @@ Before beginning the installation, ensure your system meets these requirements:
 - **Arch Linux** or an Arch-based distribution (Endeavour, Manjaro, etc.)
 - **Wayland-compatible** graphics hardware and drivers
 - **Internet connection** for downloading packages
-- **Administrative (sudo) privileges** on your system
-- At least **2GB of free disk space**
 
 ## 🔍 Pre-Installation Checklist
 
