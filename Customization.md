@@ -96,7 +96,7 @@ HyprDots includes **Fastfetch** for system information retrieval, a fast and cus
 
 ## Video Player (MPV)
 
-MPV is included in HyprDots with an optimized configuration for Intel i7-1355U with Iris Xe Graphics.
+MPV is included in HyprDots with an optimized configuration for modern Intel CPUs with Iris Xe Graphics. But will work flawlessly on most modern systems.
 
 - Default settings use Vulkan for better performance:
 ```ini
@@ -104,6 +104,7 @@ gpu-api=vulkan
 ```
 
 - Ensure Vulkan is installed and working. If your system does not support Vulkan, modify `gpu-api` to `auto` or `opengl`.
+- If u face any issues with mpv, try disabling custom shaders (Take a quick look at `$HOME/.config/mpv/mpv.conf`).
 - Further customization can be done by referring to the [MPV manual](https://mpv.io/manual/stable/).
 
 ## Editor (Neovim)
