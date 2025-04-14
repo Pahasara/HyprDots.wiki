@@ -42,7 +42,7 @@
 
 ### ⚙️ _Other Components_
 
-- _`Fluent-roundDark`_ - QT Theme
+- _`Fluent-roundDark (custom)`_ - QT Theme
 - _`Colloid-Dark`_ - GTK Theme
 - _`BugSur`_ - QT Icon Theme
 - _`Breeze-Dark`_ - GTK Icon Theme
