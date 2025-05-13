@@ -25,17 +25,14 @@ This page shows all keybindings available in the HyprDots configuration. These s
 | Keybinding | Action |
 |------------|--------|
 | `Super + X` | Open power menu |
+| `Super + Q` | Kill active window |
 | `Super SHIFT + X` | Lock session |
+| `Super + O` | Enable Zen Mode |
+| `Super SHIFT + O` | Disable Zen Mode |
 | `Super SHIFT + ESCAPE` | Exit Hyprland |
 | `Super + R` | Hide/Show Waybar |
 | `Print` | Take screenshot of entire screen |
 | `SHIFT + Print` | Take screenshot of selected area |
-
-## 🖼️ Super Management
-
-| Keybinding | Action |
-|------------|--------|
-| `Super + Q` | Kill active window |
 | `Super + F` | Toggle floating/tiling |
 | `Super SHIFT + F` | Toggle fullscreen |
 | `Super SHIFT + C` | Center floating window |
