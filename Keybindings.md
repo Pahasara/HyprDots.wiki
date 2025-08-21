@@ -11,14 +11,14 @@ This page shows all keybindings available in the HyprDots configuration. These s
 
 | Keybinding | Action |
 |------------|--------|
-| `Super + RETURN` | Open terminal |
-| `Super + space` | Open application launcher |
-| `Super + E` | Open file manager |
-| `Super + B` | Set new random wallpaper |
-| `Super SHIFT + B` | Restart bar |
-| `Super + T SHIFT` | Launch Telegram Desktop |
+| `Super + RETURN` | Open Terminal |
+| `Super + Space` | Open Application Launcher |
+| `Super + E` | Open File Manager |
+| `Super + B` | Change Wallpaper |
+| `Super SHIFT + B` | Restart Status Bar |
+| `Super + P` | Open color picker |
 | `Super + U` | Launch LibreOffice Writer |
-| `Super SHIFT + V` | Launch Vesktop |
+| `Super SHIFT + D` | Launch Discord Client |
 
 ## ⚙️ System Controls
 
@@ -27,17 +27,18 @@ This page shows all keybindings available in the HyprDots configuration. These s
 | `Super + X` | Open power menu |
 | `Super + Q` | Kill active window |
 | `Super SHIFT + X` | Lock session |
-| `Super + O` | Enable Zen Mode |
-| `Super SHIFT + O` | Disable Zen Mode |
+| `Super + Z` | Toggle Zen Mode |
 | `Super SHIFT + ESCAPE` | Exit Hyprland |
 | `Super + R` | Hide/Show Waybar |
 | `Print` | Take screenshot of entire screen |
-| `SHIFT + Print` | Take screenshot of selected area |
+| `ALT + Print` | Take screenshot of selected area |
 | `Super + F` | Toggle floating/tiling |
 | `Super SHIFT + F` | Toggle fullscreen |
 | `Super SHIFT + C` | Center floating window |
 | `Super + P SHIFT` | Toggle pseudo mode (dwindle) |
 | `Super + T` | Toggle split (dwindle) |
+| `Super + O` | Enable vibrant shader |
+| `Super SHIFT + O` | disable vibrant shader |
 
 ### Window Movement
 
@@ -70,22 +71,22 @@ This page shows all keybindings available in the HyprDots configuration. These s
 | `Super + [1-0]` | Switch to workspace 1-10 |
 | `Super SHIFT + [1-0]` | Move active window to workspace 1-10 |
 | `Super + TAB` | Switch to previous workspace |
-| `Super + Z` | Toggle special workspace (scratchpad) |
-| `Super SHIFT + Z` | Move window to special workspace |
+| `Super + M` | Toggle special workspace |
+| `Super SHIFT + M` | Move window to special workspace |
 | `Super + mouse_scroll` | Scroll through workspaces |
 
 ## 🎛️ Rofi Menus
 
 | Keybinding | Action |
 |------------|--------|
-| `Super + space` | Open app launcher |
+| `Super + Space` | Open app launcher |
 | `Super + C` | Open clipboard manager |
+| `SHIFT + R` | Delete item from clipboard |
 | `Super + I` | Open emoji selector |
 | `Super + V` | Open calculator |
 | `Super + W` | Open wifi menu |
-| `Super SHIFT + W` | Open window menu |
+| `Super SHIFT + W` | Open wallpaper manager |
 | `Super + X` | Open power menu |
-| `Super SHIFT + R` | Delete item from clipboard |
 
 ## 🎵 Media Controls
 
@@ -114,9 +115,3 @@ This page shows all keybindings available in the HyprDots configuration. These s
 |------------|--------|
 | `Super + N` | Show last notification |
 | `Super SHIFT + N` | Close all notifications |
-
-## 🔧 Utilities
-
-| Keybinding | Action |
-|------------|--------|
-| `Super + P` | Run color picker |
