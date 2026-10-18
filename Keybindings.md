@@ -1,11 +1,11 @@
-This page shows all keybindings available in the HyprDots configuration. These shortcuts are defined in `$HOME/.config/hypr/keybinds.conf`.
+This page shows all keybindings available in the HyprDots configuration. They are defined in the `binds` modules under `$HOME/.config/hypr/binds/`.
 
 ## ℹ️ General Information
 
-- The main modifier key (`$mod`) is set to the Super (Windows) key.
+- The main modifier key (`$mod`) is the Super (Windows) key.
 - Some bindings use specific modifier combinations:
   - `Super SHIFT + F`: Windows + Shift + F
-  - `Super CTRL + 0`: Windows + Control + 0
+  - `Super CTRL + L`: Windows + Control + L
 
 ## 🚀 Core Applications
 
@@ -18,7 +18,7 @@ This page shows all keybindings available in the HyprDots configuration. These s
 | `Super SHIFT + B` | Restart Status Bar |
 | `Super + P` | Open color picker |
 | `Super + U` | Launch LibreOffice Writer |
-| `Super SHIFT + D` | Launch Discord Client |
+| `Super SHIFT + D` | Launch Discord |
 
 ## ⚙️ System Controls
 
@@ -35,10 +35,10 @@ This page shows all keybindings available in the HyprDots configuration. These s
 | `Super + F` | Toggle floating/tiling |
 | `Super SHIFT + F` | Toggle fullscreen |
 | `Super SHIFT + C` | Center floating window |
-| `Super + P SHIFT` | Toggle pseudo mode (dwindle) |
+| `Super SHIFT + P` | Toggle pseudo mode (dwindle) |
 | `Super + T` | Toggle split (dwindle) |
-| `Super + O` | Enable vibrant shader |
-| `Super SHIFT + O` | disable vibrant shader |
+| `Super + O` | Enable vibrance shader |
+| `Super SHIFT + O` | Disable vibrance shader |
 
 ### Window Movement
 
@@ -115,3 +115,7 @@ This page shows all keybindings available in the HyprDots configuration. These s
 |------------|--------|
 | `Super + N` | Show last notification |
 | `Super SHIFT + N` | Close all notifications |
+
+## 🎬 mpv
+
+Inside mpv, the number keys switch shader presets (`0` clears them). The full key layout is in `$HOME/.config/mpv/input.conf`.
