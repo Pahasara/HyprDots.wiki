@@ -56,7 +56,7 @@ Fonts | Nerd Fonts (Caskaydia Mono, JetBrains Mono, Hack, Ubuntu, DejaVu), Noto 
 
 | **Category**          | **Package**                                                                                              |
 | --------------------- | -------------------------------------------------------------------------------------------------------- |
-| **Shell**             | [[zsh](https://www.zsh.org/)](https://www.zsh.org/) with [[Zinit](https://github.com/zdharma-continuum/zinit)](https://github.com/zdharma-continuum/zinit) and [[Starship](https://starship.rs/)](https://starship.rs) |
+| **Shell**             | [zsh](https://www.zsh.org/)(https://www.zsh.org/) with [Zinit](https://github.com/zdharma-continuum/zinit)(https://github.com/zdharma-continuum/zinit) and [[Starship](https://starship.rs/)](https://starship.rs) |
 | **Editor**            | [[neovim](https://github.com/neovim/neovim)](https://github.com/neovim/neovim)                                                               |
 | **Browser**           | [[Firefox](https://www.mozilla.org/firefox/)](https://www.mozilla.org/firefox/)                                                              |
 | **Clipboard Manager** | [[cliphist](https://github.com/sentriz/cliphist)](https://github.com/sentriz/cliphist)                                                          |
