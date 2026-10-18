@@ -10,7 +10,7 @@ Hyprland is the foundation of HyprDots, a dynamic tiling window manager with pow
 | Folder | What lives there |
 |--------|------------------|
 | `core/` | Core behavior: startup programs, monitors and general settings |
-| `binds/` | All keybindings (see [Keybindings](Keybindings)) |
+| `binds/` | All keybindings (see [Keybindings](https://github.com/Pahasara/HyprDots/wiki/Keybindings)) |
 | `look/` | Appearance: colors, blur/glass effects, borders, animations |
 | `rules/` | Window, workspace and layer rules |
 
@@ -192,6 +192,5 @@ If you installed the gaming group, [MangoHud](https://github.com/flightlessmango
 
 1. Check the dotfiles repository for the latest updates
 2. Explore `~/.local/bin` for utility scripts
-3. Review the [keybindings](https://www.google.com/search?q=Keybindings) guide for all available shortcuts
+3. Review the [keybindings](https://www.google.com/url?sa=E&source=gmail&q=https://github.com/Pahasara/HyprDots/wiki/Keybindings) guide for all available shortcuts
 4. Join the Hyprland community for tips and shared configurations
-
