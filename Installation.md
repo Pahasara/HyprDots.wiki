@@ -98,7 +98,7 @@ Key things to know after first login:
 The first time Zsh starts, Zinit downloads the shell plugins. Give it a moment.
 
 > [!IMPORTANT]
-> If you run into issues, see *[Troubleshooting](https://www.google.com/search?q=Troubleshooting)*.
+> If you run into issues, see *[Troubleshooting](https://www.google.com/url?sa=E&source=gmail&q=https://github.com/Pahasara/HyprDots/wiki/Troubleshooting)*.
 
 ## 🔄 Updating HyprDots
 
@@ -137,9 +137,9 @@ upgrade
 
 ## 📚 Next Steps
 
-* [Keybindings](https://www.google.com/search?q=Keybindings) - Learn all available keyboard shortcuts
-* [Customization](https://www.google.com/search?q=Customization) - Personalize your setup
-* [Components](https://www.google.com/search?q=Components) - Learn about the included software
+* [Keybindings](https://www.google.com/url?sa=E&source=gmail&q=https://github.com/Pahasara/HyprDots/wiki/Keybindings) - Learn all available keyboard shortcuts
+* [Customization](https://www.google.com/url?sa=E&source=gmail&q=https://github.com/Pahasara/HyprDots/wiki/Customization) - Personalize your setup
+* [Components](https://www.google.com/url?sa=E&source=gmail&q=https://github.com/Pahasara/HyprDots/wiki/Components) - Learn about the included software
 
 ---
 
